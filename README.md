@@ -1,17 +1,23 @@
-# modul13_fikri
+# MODUL 13 – FLUTTER
 
-A new Flutter project.
+Dokumentasi Praktikum Flutter
 
-## Getting Started
+## 1. Stateless Widget
 
-This project is a starting point for a Flutter application.
+**Screenshot:**
 
-A few resources to get you started if this is your first Flutter project:
+![Stateless Widget](screenshots/stateless.png)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 2. Stateful Widget
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+**Screenshot:**
+
+![Stateful Widget](screenshots/stateful.png)
+
+## 3. Latihan 1
+
+**Screenshot:**
+
+![Latihan 1](screenshots/latihan1.png)
+
+---
