@@ -6,7 +6,7 @@ Dokumentasi Praktikum Flutter
 
 **Screenshot:**
 
-![Stateless Widget](screenshots/stateless.png)
+![Stateless Widget](screenshots/stateles.png)
 
 ## 2. Stateful Widget
 
